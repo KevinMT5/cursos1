@@ -1,0 +1,10 @@
+
+
+<div class="grid">
+  <div class="card" *ngFor="let curso of cursos">
+    <img [src]="curso.imagen" alt="{{curso.titulo}}">
+    <h3>{{ curso.titulo }}</h3>
+    <p>{{ curso.descripcion }}</p>
+    <small>Instructor: {{ curso.instructor }}</small>
+  </div>
+</div>

@@ -1,0 +1,96 @@
+/* Fuente llamativa */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Orbitron:wght@400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+.welcome-container {
+  text-align: center;
+  margin-top: 3rem;
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: fadeInDown 1s forwards;
+
+  h1 {
+    font-weight: 700;
+    font-size: 3rem;
+    color: #2c3e50;
+    font-family: 'roboto', sans-serif;
+  }
+
+  p {
+    font-weight: 400;
+    font-size: 1.2rem;
+    color: #555;
+    font-family: 'roboto', sans-serif;
+  }
+}
+
+.role-selection {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 3rem;
+  flex-wrap: wrap;
+}
+
+.role-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s forwards;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  h2 {
+    font-weight: 600;
+    font-size: 1.5rem;
+    color: #34495e;
+    font-family: 'roboto', sans-serif;
+  }
+
+  p {
+    font-weight: 400;
+    color: #555;
+    font-size: 0.95rem;
+    font-family: 'roboto', sans-serif;
+  }
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  }
+}
+
+.role-card:nth-child(1) {
+  animation-delay: 1s;
+}
+
+.role-card:nth-child(2) {
+  animation-delay: 1.2s;
+}
+
+/* Animaciones */
+@keyframes fadeInDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

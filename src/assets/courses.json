@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "titulo": "Angular desde cero",
+    "descripcion": "Aprende Angular paso a paso.",
+    "imagen": "assets/angular.png",
+    "instructor": "Kevin Torres",
+    "lecciones": ["Introducción", "Componentes", "Servicios"]
+  },
+  {
+    "id": 2,
+    "titulo": "JavaScript avanzado",
+    "descripcion": "Domina las funciones y asincronía.",
+    "imagen": "assets/js.png",
+    "instructor": "Ana López",
+    "lecciones": ["Closures", "Promesas", "Async/Await"]
+  }
+]
